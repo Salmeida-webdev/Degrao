@@ -1,0 +1,11 @@
+{
+  "name": "degrao-lms",
+  "version": "1.0.0",
+  "description": "Plataforma de cursos Degrão com frontend Netlify e API Cloudflare Workers/D1.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

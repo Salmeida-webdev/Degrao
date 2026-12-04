@@ -1,0 +1,21 @@
+name = "degrao-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-04"
+
+[observability]
+enabled = true
+
+[vars]
+ALLOWED_ORIGIN = "https://degrao.netlify.app"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "degrao-prod"
+database_id = "b4141e44-ac69-4472-89fd-8dca638090ca"
+migrations_dir = "drizzle"
+migrations_table = "d1_migrations"
+
+[[ratelimits]]
+name = "LOGIN_LIMITER"
+namespace_id = "612041204"
+simple = { limit = 10, period = 60 }

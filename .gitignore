@@ -1,0 +1,11 @@
+dist/
+node_modules/
+.netlify/
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+.sites-runtime/
+outputs/
+*.log
